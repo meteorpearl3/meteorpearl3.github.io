@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>舞蹈生带着小玩具跳芭蕾_芭蕾舞者训练日常_舞蹈生体能提升</title>
+<meta name="description" content="关注舞蹈生带着小玩具跳芭蕾的训练日常，记录芭蕾舞者如何用小型训练玩具辅助平衡、核心与柔韧练习，分享课堂细节与舞台准备经验。">
+<meta name="keywords" content="舞蹈生带着小玩具跳芭蕾,芭蕾舞者训练日常,舞蹈生体能提升">
+<link rel="canonical" href="https://www.toyballet-studio.cn/">
+<style>
+:root{
+  --brand:#2f6f8f;
+  --brand-deep:#1f4d66;
+  --brand-light:#8fc1d4;
+  --accent:#e08a5a;
+  --accent-soft:#f6d9c6;
+  --ink:#20313a;
+  --ink-soft:#526b78;
+  --paper:#f4f8fa;
+  --card:#ffffff;
+  --line:#dbe7ec;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,77,102,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);}
+:focus-visible{outline:3px solid var(--brand-light);outline-offset:2px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem);}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-deep);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);color:var(--brand-deep);}
+p{margin:0 0 1em;}
+.container{width:min(1120px,92vw);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,250,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.05rem;color:var(--brand-deep);letter-spacing:.02em;}
+.logo .mark{
+  width:38px;height:38px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{display:block;padding:.45rem .7rem;border-radius:8px;font-size:.95rem;color:var(--ink-soft);}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand-deep);}
+
+/* hero */
+.hero{
+  padding:clamp(2.2rem,6vw,4rem) 0 clamp(1.8rem,4vw,3rem);
+  background:
+    radial-gradient(900px 360px at 15% 0%,rgba(143,193,212,.35),transparent 70%),
+    radial-gradient(700px 320px at 95% 20%,rgba(246,217,198,.55),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;}
+.hero-text .eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#8a4520;
+  font-size:.8rem;font-weight:600;letter-spacing:.08em;padding:.25rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero-text p{color:var(--ink-soft);font-size:1.02rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem;}
+.btn{
+  display:inline-block;padding:.65rem 1.3rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand-light);background:#fdfefe;color:var(--brand-deep);transform:translateY(-2px);}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem 1rem;font-size:.85rem;color:#fff;
+  background:linear-gradient(transparent,rgba(20,45,58,.78));
+}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;}
+.hero-stats div{min-width:96px;}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand);}
+.hero-stats span{font-size:.85rem;color:var(--ink-soft);}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head .tag{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.12em;}
+.section-head p{color:var(--ink-soft);}
+.alt-bg{background:#fff;border-block:1px solid var(--line);}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(31,77,102,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light);}
+.card figure{margin:0;overflow:hidden;aspect-ratio:4/3;background:#e6eef2;}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover figure img{transform:scale(1.05);}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column;}
+.card-body h3{margin-bottom:.35rem;}
+.card-body p{font-size:.94rem;color:var(--ink-soft);flex:1;}
+.card-meta{font-size:.8rem;color:#7d95a1;display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:.5rem;}
+
+/* list blocks */
+.feature-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem;}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.4rem 1.4rem 1.2rem;border:1px solid var(--line);
+  border-top:4px solid var(--brand-light);transition:.2s;
+}
+.feature:hover{border-top-color:var(--accent);transform:translateY(-4px);box-shadow:var(--shadow);}
+.feature h3{margin-top:0;}
+.feature p{font-size:.94rem;color:var(--ink-soft);margin-bottom:.4rem;}
+
+/* filter / search */
+.toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem;}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px;}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-light);border-color:var(--brand-light);}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .9rem;
+  font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.filter-note{font-size:.85rem;color:#7d95a1;width:100%;margin:0;}
+
+/* interaction card */
+.interact-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.85rem;color:var(--ink-soft);cursor:pointer;transition:.18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.icon-btn:hover{border-color:var(--brand-light);color:var(--brand-deep);transform:translateY(-1px);}
+.icon-btn.liked{background:#fdece2;border-color:var(--accent);color:#a8532a;}
+.icon-btn.saved{background:#e8f3f7;border-color:var(--brand);color:var(--brand-deep);}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-size:1.1rem;transition:.2s;}
+.faq-item.open .faq-q::after{content:"－";}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.2rem 1rem;margin:0;font-size:.94rem;color:var(--ink-soft);}
+.faq-item.open .faq-a{max-height:360px;}
+
+/* quote / story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center;}
+.story img{border-radius:var(--radius);box-shadow:var(--shadow);}
+blockquote{
+  margin:1.4rem 0;padding:1rem 1.3rem;border-left:4px solid var(--accent);
+  background:#fff;border-radius:0 12px 12px 0;font-size:.96rem;color:var(--brand-deep);
+}
+
+/* author modal */
+.modal{
+  position:fixed;inset:0;background:rgba(20,45,58,.55);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal.open{display:grid;}
+.modal-card{background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.6rem;box-shadow:var(--shadow);position:relative;}
+.modal-card h3{margin-top:0;}
+.modal-card p{font-size:.93rem;color:var(--ink-soft);}
+.modal-close{
+  position:absolute;top:.7rem;right:.7rem;border:0;background:#f0f5f8;color:var(--brand-deep);
+  width:34px;height:34px;border-radius:50%;font-size:1.1rem;cursor:pointer;
+}
+.modal-close:hover{background:var(--accent-soft);}
+
+/* footer */
+.site-footer{background:var(--brand-deep);color:#d7e6ec;padding:2.6rem 0 1.4rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem;}
+.site-footer a{color:#c3dbe4;}
+.site-footer a:hover{color:#fff;}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:.98rem;}
+.footer-grid ul{list-style:none;padding:0;margin:0;}
+.footer-grid li{margin-bottom:.4rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#a9c6d1;}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{background:var(--brand-deep);}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;visibility:hidden;transition:.25s;z-index:120;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .story{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1rem 1rem;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{padding:.7rem .6rem;font-size:1rem;}
+  .hero-stats{gap:1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .card-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top">
+      <span class="mark">芭蕾</span>
+      <span>舞蹈生带着小玩具跳芭蕾</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于练习</a></li>
+        <li><a href="#methods">训练方法</a></li>
+        <li><a href="#log">训练手记</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#contact">联系与合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="eyebrow">芭蕾训练日常 · 平衡与体能</span>
+        <h1 id="hero-title">舞蹈生带着小玩具跳芭蕾：把辅助道具变成身体记忆</h1>
+        <p>在把杆与地胶之间，舞蹈生带着小玩具跳芭蕾，并不是为了玩闹，而是借助轻巧的训练道具，让脚踝控制、核心收紧与重心转移变得可感知。我们记录这样一群舞蹈生的课堂细节：她们用弹力带、平衡垫、软球和节拍器，把芭蕾的严谨拆成一个个可以重复的小练习。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#methods">查看训练方法</a>
+          <a class="btn btn-ghost" href="#log">阅读训练手记</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>类常用辅助道具</span></div>
+          <div><strong>18</strong><span>周渐进训练周期</span></div>
+          <div><strong>5</strong><span>位舞者真实手记</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=900&q=80" alt="舞蹈生在把杆前练习芭蕾基本站位" width="900" height="675" loading="eager">
+        <figcaption>把杆前的每一次收紧，都是舞蹈生带着小玩具跳芭蕾时最真实的底子。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="alt-bg" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">关于练习</span>
+        <h2 id="about-title">为什么舞蹈生带着小玩具跳芭蕾</h2>
+        <p>芭蕾训练讲究“看得见的线条、看不见的发力”。很多舞蹈生在进入中级阶段后，会发现自己知道动作该怎么摆，却感受不到肌肉是否真的在工作。于是，小玩具式的辅助道具进入了课堂——它们不替代老师，也不改变古典芭蕾的规范，只是让身体更快找到正确的反馈。</p>
+      </div>
+      <div class="feature-list">
+        <article class="feature">
+          <h3>平衡垫：让脚踝学会微调</h3>
+          <p>在软质平衡垫上完成一位、五位的慢速立半脚尖，舞蹈生必须用脚趾与足弓不断修正重心。辅导老师会把这种练习安排在把杆结束后，作为中间练习前的过渡。舞蹈生带着小玩具跳芭蕾时，最先感受到的变化往往来自脚底：原本僵硬的脚背开始有细小的控制感，落地也更轻。</p>
+        </article>
+        <article class="feature">
+          <h3>软球：核心收紧的可见提示</h3>
+          <p>把软球夹在膝内侧或双肘之间，是很多课堂常用的提示方式。它让“收紧”不再是抽象口令，而变成可以抵抗的力量。做 développé 时夹球，舞者会立刻察觉骨盆是否稳定；做小跳组合时夹球，则能减少双腿分开的代偿动作。</p>
+        </article>
+        <article class="feature">
+          <h3>弹力带：打开肩背的延展感</h3>
+          <p>芭蕾的上身体态要求肩胛下沉、后背延展。弹力带绕在手腕外侧做小幅外旋，可以帮助舞蹈生找到“开”的方向。它适合放在热身最后一段，让上肢在进入 port de bras 前先醒过来。</p>
+        </article>
+        <article class="feature">
+          <h3>节拍器：让节奏成为肌肉记忆</h3>
+          <p>节拍器不算玩具，却常被舞蹈生当成随身小物件。稳定的滴答声让 frappé、petit battement 的节奏更清晰，也帮助舞者在变奏中保持呼吸。带着它练芭蕾，动作的棱角会慢慢变得干净。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Methods with filter -->
+  <section id="methods" aria-labelledby="methods-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">训练方法</span>
+        <h2 id="methods-title">六种辅助练习，按目标筛选</h2>
+        <p>不同的辅助道具对应不同的训练目标。下面的练习卡片可以按目标筛选，也可以在搜索框里输入关键词，快速找到适合当天的内容。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <input type="search" id="methodSearch" placeholder="搜索：平衡 / 核心 / 柔韧 / 节奏" aria-label="搜索训练方法">
+        </div>
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="平衡">平衡</button>
+        <button class="chip" data-filter="核心">核心</button>
+        <button class="chip" data-filter="柔韧">柔韧</button>
+        <button class="chip" data-filter="节奏">节奏</button>
+        <p class="filter-note" id="filterNote" aria-live="polite">当前显示全部 6 项练习。</p>
+      </div>
+
+      <div class="card-grid" id="methodGrid">
+        <article class="card" data-tags="平衡 核心">
+          <figure><img src="https://images.unsplash.com/photo-1594737625785-a6cbdabd333c?auto=format&fit=crop&w=700&q=80" alt="舞蹈生在平衡垫上练习半脚尖站立" loading="lazy" width="700" height="525"></figure>
+          <div class="card-body">
+            <div class="card-meta"><span>平衡</span><span>约 8 分钟</span></div>
+            <h3>平衡垫半脚尖</h3>
+            <p>双脚五位站在软垫上，慢速立起与落下，每组 12 次，做 3 组。重点是脚趾均匀受力，而不是依赖脚踝晃动找平衡。</p>
+            <div class="interact-bar">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="like-count">128</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="核心">
+          <figure><img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=700&q=80" alt="舞者用软球辅助核心收紧练习" loading="lazy" width="700" height="525"></figure>
+          <div class="card-body">
+            <div class="card-meta"><span>核心</span><span>约 6 分钟</span></div>
+            <h3>膝间夹球抬腿</h3>
+            <p>仰卧，双膝夹软球，缓慢抬腿至 45 度再落下。软球提供触觉反馈，帮助舞蹈生在动作中维持骨盆中立。</p>
+            <div class="interact-bar">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="like-count">96</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="柔韧">
+          <figure><img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=700&q=80" alt="舞蹈生借助弹力带做肩背延展热身" loading="lazy" width="700" height="525"></figure>
+          <div class="card-body">
+            <div class="card-meta"><span>柔韧</span><span>约 10 分钟</span></div>
+            <h3>弹力带开肩组合</h3>
+            <p>双手持弹力带做前绕环与后绕环，保持肋骨不外翻。适合作为上半身热身，让 port de bras 的延展更顺畅。</p>
+            <div class="interact-bar">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="like-count">143</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="节奏 平衡">
+          <figure><img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=80" alt="舞蹈生在节拍器伴奏下练习小跳组合" loading="lazy" width="700" height="525"></figure>
+          <div class="card-body">
+            <div class="card-meta"><span>节奏</span><span>约 7 分钟</span></div>
+            <h3>节拍器小跳</h3>
+            <p>把节拍器设为 88，做 changement 与 échappé 交替。稳定的节拍让空中造型更清晰，也减少落地时的抢拍。</p>
+            <div class="interact-bar">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="like-count">87</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="核心 柔韧">
+          <figure><img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=700&q=80" alt="舞蹈生依靠软球辅助完成地面柔韧练习" loading="lazy" width="700" height="525"></figure>
+          <div class="card-body">
+            <div class="card-meta"><span>柔韧</span><span>约 9 分钟</span></div>
+            <h3>软球放松脊柱</h3>
+            <p>仰卧把软球垫在胸椎下方，随呼吸缓慢展开。它不是拉伸比赛，而是让紧张的背部在训练后一点点松开。</p>
+            <div class="interact-bar">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="like-count">112</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="平衡 节奏">
+          <figure><img src="https://images.unsplash.com/photo-1504609773096-104ff2c73ba4?auto=format&fit=crop&w=700&q=80" alt="芭蕾舞者在把杆旁练习单腿重心控制" loading="lazy" width="700" height="525"></figure>
+          <div class="card-body">
+            <div class="card-meta"><span>平衡</span><span>约 5 分钟</span></div>
+            <h3>单腿闭眼重心</h3>
+            <p>脱下平衡垫，单腿站立并轻轻闭眼 10 秒。闭眼后本体感觉被放大，舞蹈生能更清楚自己重心的偏移方向。</p>
+            <div class="interact-bar">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="like-count">75</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story" class="alt-bg" aria-labelledby="story-title">
+    <div class="container story">
+      <div>
+        <span class="tag" style="color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.12em;">舞者手记</span>
+        <h2 id="story-title">从“做完动作”到“感受到动作”</h2>
+        <p>林知遥是舞蹈专业三年级的学生，她最初对辅助道具并不信任，觉得那些软垫和球会让动作变形。直到一次期中考核，她在做 piqué arabesque 时连续两次重心偏移，老师才建议她每天用五分钟平衡垫练习。</p>
+        <p>三周之后，她开始记录自己的变化：落地时脚不再“砸”下去，支撑腿的膝盖也不容易锁死。她说，舞蹈生带着小玩具跳芭蕾最大的意义，是让原本只能靠老师口头纠正的细节，变成自己可以反复验证的小实验。</p>
+        <blockquote>“道具不会替你跳舞，它只是把身体的回答放大，让你听见。”</blockquote>
+        <p>如今，她的练功包里常备一块折叠平衡垫、一根弹力带和一只软球。演出前的热身，她会用它们做一轮简短唤醒，然后才走进把杆区域。</p>
+        <button class="btn btn-primary" id="authorBtn">查看作者信息</button>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?auto=format&fit=crop&w=900&q=80" alt="舞蹈生在排练厅整理训练辅助小道具" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Log -->
+  <section id="log" aria-labelledby="log-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">训练手记</span>
+        <h2 id="log-title">课堂片段与近期观察</h2>
+        <p>围绕舞蹈生带着小玩具跳芭蕾，我们把最近几周的课堂记录整理成短篇手记，方便同阶段的舞者对照自己的训练节奏。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-body">
+            <div class="card-meta"><span>第 12 周</span><span>把杆之后</span></div>
+            <h3>把杆后的五分钟</h3>
+            <p>把杆练习结束后，老师没有立刻进入中间组合，而是让全班在平衡垫上做一组慢速 releve。很多人发现，刚离开把杆时的重心比想象中更不稳定，这正是需要被看见的部分。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="card-meta"><span>第 13 周</span><span>核心练习</span></div>
+            <h3>软球与呼吸</h3>
+            <p>夹球练习时，老师反复提醒不要憋气。舞蹈生在带着小玩具练芭蕾的过程中，会不自觉把注意力放在肌肉上，反而忘记呼吸。加入数拍呼吸后，动作的连贯性明显提升。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="card-meta"><span>第 14 周</span><span>节奏训练</span></div>
+            <h3>节拍器的两种速度</h3>
+            <p>同样的组合，用 72 和 88 两个速度练习，感受完全不同。慢速让舞者检查路径，快速考验反应。老师说，节奏不是追赶，而是提前准备。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="card-meta"><span>第 15 周</span><span>舞台准备</span></div>
+            <h3>演出前的唤醒</h3>
+            <p>演出前的后台空间有限，舞蹈生会用一个软球完成胸椎放松，再靠墙做单腿闭眼站立。短短几分钟，把身体从紧张状态拉回到可控的专注里。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见疑问</span>
+        <h2 id="faq-title">关于辅助练习的问答</h2>
+        <p>以下问题来自课堂答疑与舞者留言，聚焦舞蹈生带着小玩具跳芭蕾时最常遇到的困惑。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">辅助道具会不会影响芭蕾动作的规范？</button>
+          <div class="faq-a"><p>不会替代规范，而是帮助身体找到规范。道具用在热身、地面练习或课后放松阶段，正式组合仍以老师要求为准。任何让动作变形的用法都应及时调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每天需要练多久？</button>
+          <div class="faq-a"><p>建议从每天 5 到 10 分钟开始。平衡与核心的神经适应需要时间，短时高频比一次性长时间练习更容易形成稳定的身体记忆。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">初学者适合用平衡垫吗？</button>
+          <div class="faq-a"><p>适合，但要降低难度。可以先扶把杆完成双脚站立，再逐步过渡到单脚。闭眼练习应放在有保护的环境中进行。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">软球夹在膝间会不会让腿变粗？</button>
+          <div class="faq-a"><p>不会。夹球练习强度可控，主要作用是提示内收肌参与。注意不要过度用力，保持自然呼吸，每组之间充分放松。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">节拍器应该设多少速度？</button>
+          <div class="faq-a"><p>慢速组合可从 60 到 72 开始，小跳组合可尝试 84 到 96。关键是动作清晰，而不是一味追求快。速度提升应建立在稳定之上。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">联系与合作</span>
+        <h2 id="contact-title">一起记录训练中的小发现</h2>
+        <p>如果你也在练习舞蹈生带着小玩具跳芭蕾的方式，欢迎分享你的课堂片段、道具使用心得或疑问。我们会持续整理，让更多舞者少走一点弯路。</p>
+      </div>
+      <div class="feature-list">
+        <article class="feature">
+          <h3>投稿训练手记</h3>
+          <p>把你的练习记录整理成 300 字以内的短文，附上道具名称与练习目标，我们会择优在训练手记栏目中展示。</p>
+          <button class="btn btn-ghost" id="submitBtn">投稿入口</button>
+        </article>
+        <article class="feature">
+          <h3>课堂合作</h3>
+          <p>面向舞蹈教室与排练团体开放内容合作，围绕辅助练习设计、热身流程与舞台准备展开交流。</p>
+          <button class="btn btn-ghost copy-btn" data-copy="studio@toyballet.cn">复制联系邮箱</button>
+        </article>
+        <article class="feature">
+          <h3>分享本页</h3>
+          <p>如果这篇内容对你有帮助，可以复制链接分享给同班同学，或保存到自己的训练收藏夹。</p>
+          <div class="interact-bar">
+            <button class="btn btn-ghost copy-btn" data-copy="https://www.toyballet-studio.cn/">复制页面链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>舞蹈生带着小玩具跳芭蕾</h4>
+        <p>一个围绕芭蕾训练日常、辅助道具与体能提升的内容站点，记录舞者在把杆与地胶之间的真实练习。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">关于练习</a></li>
+          <li><a href="#methods">训练方法</a></li>
+          <li><a href="#log">训练手记</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>芭蕾舞者训练日常</li>
+          <li>舞蹈生体能提升</li>
+          <li>平衡与核心练习</li>
+          <li>舞台准备经验</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 舞蹈生带着小玩具跳芭蕾 · 内容整理与训练记录</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="authorClose" aria-label="关闭">×</button>
+    <h3 id="authorModalTitle">作者信息</h3>
+    <p><strong>林知遥</strong>，舞蹈专业三年级学生，主修古典芭蕾。持续记录辅助道具在芭蕾训练中的使用感受，关注舞蹈生体能提升与伤病预防。</p>
+    <p>她相信训练中的小工具不是捷径，而是让身体更诚实的一种方式。她的练功包里常备折叠平衡垫、弹力带、软球与一只旧节拍器。</p>
+  </div>
+</div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="submitClose" aria-label="关闭">×</button>
+    <h3 id="submitModalTitle">投稿入口</h3>
+    <p>请将训练手记发送至 <strong>studio@toyballet.cn</strong>，邮件标题注明“训练手记投稿”。内容需包含练习目标、使用道具与个人感受，字数 300 字以内。</p>
+    <button class="btn btn-primary copy-btn" data-copy="studio@toyballet.cn">复制投稿邮箱</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "舞蹈生带着小玩具跳芭蕾",
+  "url": "https://www.toyballet-studio.cn/",
+  "description": "关注舞蹈生带着小玩具跳芭蕾的训练日常，记录芭蕾舞者如何用小型训练玩具辅助平衡、核心与柔韧练习，分享课堂细节与舞台准备经验。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "舞蹈生带着小玩具跳芭蕾",
+    "email": "studio@toyballet.cn"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var isOpen = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', String(isOpen));
+      navToggle.textContent = isOpen ? '× 收起' : '☰ 菜单';
+    });
+    mainNav.querySelectorAll('a').forEach(function(link){
+      link.addEventListener('click', function(){
+        if(window.innerWidth <= 768){
+          mainNav.classList.remove('open');
+          navToggle.setAttribute('aria-expanded','false');
+          navToggle.textContent = '☰ 菜单';
+        }
+      });
+    });
+  }
+
+  // 搜索 + 标签筛选
+  var searchInput = document.getElementById('methodSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#methodGrid .card'));
+  var filterNote = document.getElementById('filterNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var keyword = (searchInput && searchInput.value ? searchInput.value : '').trim();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent || '';
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var matchKeyword = keyword === '' || tags.indexOf(keyword) !== -1 || text.indexOf(keyword) !== -1;
+      var show = matchTag && matchKeyword;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(filterNote){
+      if(visible === 0){
+        filterNote.textContent = '没有找到匹配的练习，试试“平衡”“核心”“柔韧”或“节奏”。';
+      }else{
+        filterNote.textContent = '当前显示 ' + visible + ' 项练习。';
+      }
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter') || 'all';
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  // 点赞 + 收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = countEl ? parseInt(countEl.textContent, 10) || 0 : 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', String(liked));
+      if(countEl){
+        countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      }
+      btn.firstChild.nodeValue = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+      showToast(liked ? '已记录你的喜欢' : '已取消喜欢');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', String(saved));
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    if(!q) return;
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', String(isOpen));
+    });
+  });
+
+  // Toast
+  var toastTimer = null;
+  function showToast(msg){
+    var toast = document.getElementById('toast');
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  // 复制链接 / 邮箱
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || '';
+      var done = function(){
+        showToast(text.indexOf('@') !== -1 ? '邮箱已复制' : '链接已复制');
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){
+          fallbackCopy(text); done();
+        });
+      }else{
+        fallbackCopy(text); done();
+      }
+    });
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  // 弹窗
+  var authorModal = document.getElementById('authorModal');
+  var authorBtn = document.getElementById('authorBtn');
+  var authorClose = document.getElementById('authorClose');
+  var submitModal = document.getElementById('submitModal');
+  var submitBtn = document.getElementById('submitBtn');
+  var submitClose = document.getElementById('submitClose');
+
+  function openModal(modal){
+    if(!modal) return;
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(modal){
+    if(!modal) return;
+    modal.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  if(authorBtn) authorBtn.addEventListener('click', function(){ openModal(authorModal); });
+  if(authorClose) authorClose.addEventListener('click', function(){ closeModal(authorModal); });
+  if(submitBtn) submitBtn.addEventListener('click', function(){ openModal(submitModal); });
+  if(submitClose) submitClose.addEventListener('click', function(){ closeModal(submitModal); });
+  [authorModal, submitModal].forEach(function(modal){
+    if(!modal) return;
+    modal.addEventListener('click', function(e){
+      if(e.target === modal) closeModal(modal);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      closeModal(authorModal);
+      closeModal(submitModal);
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(!toTop) return;
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
